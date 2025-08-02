@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thoda South Ho Jaye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="title">
+      <h3>🍚 Thoda South Ho Jaye</h3>
+    </div>
+    <nav>
+      <input type="text" placeholder="Search..." />
+      <button>🔍</button>
+      <a href="B.html">Menu</a>
+      <a href="#" onclick="toggleLogin()">Login</a>
+    </nav>
+  </header>
+
+  <!-- Login Section (hidden by default) -->
+  <div id="login-form">
+    <div class="login-box">
+      <h2>🔐 Login</h2>
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <button onclick="loginUser()">Login</button>
+      <p id="login-message"></p>
+      <span onclick="toggleLogin()" class="close-btn">✖</span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <h2>Delicious Food, Delivered Fast</h2>
+    <p>Order now from your favorite restaurants</p>
+    <a href="B.html" class="order-btn">Order Now</a>
+  </section>
+
+  <section class="menu">
+    <h2>Popular Dishes</h2>
+    <div class="food-container">
+      <div class="food-card">
+        <img src="Idli.jpg" alt="Idli" />
+        <h3>Idli</h3>
+        <p>₹ Free</p>
+        <a href="address.html"><button>Order</button></a>
+      </div>
+      <div class="food-card">
+        <img src="uttapam.jpeg" alt="Uttapam" />
+        <h3>Uttapam</h3>
+        <p>₹ Free</p>
+        <a href="address.html"><button>Order</button></a>
+      </div>
+      <div class="food-card">
+        <img src="Doas.jpeg" alt="Dosa" />
+        <h3>Dosa</h3>
+        <p>₹ Free</p>
+        <a href="address.html"><button>Order</button></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Thoda South Ho Jaye. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleLogin() {
+      const loginForm = document.getElementById('login-form');
+      loginForm.style.display = loginForm.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    function loginUser() {
+      const email = document.getElementById('email').value;
+      const pass = document.getElementById('password').value;
+      const message = document.getElementById('login-message');
+
+      if (email === "user@example.com" && pass === "1234") {
+        message.innerText = "Login successful!";
+        message.style.color = "green";
+      } else {
+        message.innerText = "Invalid email or password!";
+        message.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
